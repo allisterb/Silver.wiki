@@ -8,7 +8,7 @@ The Stratis [smart contract validator](https://github.com/stratisproject/Stratis
 * Determinism validators
  
 # Format validators
-Format validators and policies analyze how CIL code is defined and organized and.
+Format validators and policies analyze how CIL code in a smart contract is defined and organized, what types can be used and referenced, and what C# syntax is allowed.
 ````csharp
 public static ValidationPolicy Default = new ValidationPolicy()
             .ModuleDefValidator(new AssemblyReferenceValidator(AllowedAssemblies))
